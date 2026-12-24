@@ -73,9 +73,9 @@
   <a href="#installer">Installer</a>
 <a href="#demarrer">Démarrer</a>
   <a href="#remplir">Remplir sa signature</a>
-  <a href="#installer-outlook">Installer dans Outlook</a>
+  <a href="#installer-outlook">Installer dans Outlook classique</a>
   <a href="#nouvel-outlook">Nouvel Outlook</a>
-  <a href="#m365">Synchroniser vers Microsoft 365</a>
+  <a href="#m365">Envoyer vers le nouvel Outlook</a>
   <a href="#installees">Signatures installées</a>
   <a href="#autres">Autres actions</a>
   <a href="#faq">Questions fréquentes</a>
@@ -87,7 +87,7 @@
 <p class="part-intro">Quelques minutes suffisent, une seule fois. Ensuite, la signature se met à jour toute seule.</p>
 
 <h3 id="installer">Installer</h3>
-<p>Ouvrez le lien d'installation reçu de la DSI et cliquez sur <b>Installer</b>. Ouvrez le fichier <b>Installer-SignaturesOutlook.exe</b> depuis la barre de téléchargements, choisissez votre entité (si vous aviez déjà une signature, la vôtre est proposée), puis <b>Installer la signature</b>. Après quelques secondes, « C'est prêt ! » s'affiche : votre signature est dans Outlook. Aucun droit administrateur n'est nécessaire.</p>
+<p>Ouvrez le lien d'installation reçu de la DSI et cliquez sur <b>Installer</b>. Ouvrez le fichier <b>Installer-SignaturesOutlook.exe</b> depuis la barre de téléchargements, choisissez votre entité (si vous aviez déjà une signature, la vôtre est proposée), puis <b>Installer la signature</b>. Après quelques secondes, « C'est prêt ! » s'affiche : les étapes à suivre pour votre Outlook sont indiquées, pour Outlook classique comme pour le nouvel Outlook. Aucun droit administrateur n'est nécessaire.</p>
 <div class="note">Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>, après avoir vérifié que le fichier s'appelle bien <b>Installer-SignaturesOutlook.exe</b>. En cas de doute, contactez la DSI.</div>
 
 <h3 id="demarrer">Démarrer</h3>
@@ -112,25 +112,25 @@
 <p>À droite, les deux onglets d'aperçu montrent la signature d'un <b>nouveau message</b> (complète) et d'une <b>réponse</b> (version courte).</p>
 
 <h3 id="nouvel-outlook">Vous utilisez le nouvel Outlook</h3>
-<p>L'appli reconnaît l'Outlook utilisé sur le poste et l'indique : sur la page d'installation (« Outlook détecté sur ce poste ») et dans la barre du bas de l'appli.</p>
+<p>L'appli gère <b>Outlook classique</b> (menu « Fichier » en haut à gauche) et le <b>nouvel Outlook</b> (pas de menu « Fichier »). Les deux boutons sont toujours nommés, sauf si le nouvel Outlook est seul sur le poste. Pour revoir les étapes : « Autres actions » &gt; « Quel Outlook ? Les étapes à suivre ».</p>
 <ul>
-  <li><b>Outlook classique</b> : « Installer dans Outlook » suffit.</li>
-  <li><b>Nouvel Outlook</b> : il ne lit pas les signatures enregistrées sur le poste, seulement celle de votre boîte Microsoft 365. Le bouton principal devient <b>« Envoyer vers le nouvel Outlook »</b>. Une fenêtre PowerShell s'ouvre, Microsoft peut demander votre connexion, et la première fois un composant Microsoft s'installe (2 à 5 minutes). La signature vaut aussi pour Outlook sur le web.</li>
-  <li><b>Les deux</b> : les deux boutons sont affichés ; après « Installer dans Outlook classique », l'appli propose l'envoi vers le nouvel Outlook.</li>
+  <li><b>Outlook classique</b> : « Installer dans Outlook classique » suffit.</li>
+  <li><b>Nouvel Outlook</b> : il ne lit pas les signatures enregistrées sur le poste, seulement celle de votre boîte Microsoft 365. Cliquez sur <b>« Envoyer vers le nouvel Outlook »</b>. Une fenêtre PowerShell s'ouvre, Microsoft peut demander votre connexion, et la première fois un composant Microsoft s'installe (2 à 5 minutes). La signature vaut aussi pour Outlook sur le web.</li>
+  <li><b>Les deux</b> : utilisez les deux boutons ; si le nouvel Outlook est détecté comme utilisé, après « Installer dans Outlook classique », l'appli propose l'envoi vers le nouvel Outlook.</li>
 </ul>
 <p><b>Si l'envoi échoue</b>, l'appli propose une autre méthode sans rien installer : « Autres actions » &gt; « Coller dans le nouvel Outlook ». La signature est copiée, la page des signatures d'Outlook s'ouvre, il reste à faire Ctrl+V puis Enregistrer.</p>
 <p><b>Coordonnées</b> : sans Outlook classique, l'annuaire ne peut pas être lu en entier. L'appli reprend au mieux votre nom et votre adresse ; la fonction et les téléphones sont à saisir, et l'appli dit pourquoi.</p>
 
-<h3 id="installer-outlook">Installer dans Outlook</h3>
-<p>Cliquez sur <span class="btn">Installer dans Outlook</span>. Deux signatures sont créées dans Outlook (version classique) :</p>
+<h3 id="installer-outlook">Installer dans Outlook classique</h3>
+<p>Cliquez sur <span class="btn">Installer dans Outlook classique</span>. Deux signatures sont créées dans Outlook (version classique) :</p>
 <ul>
   <li>la signature <b>complète</b>, ajoutée automatiquement aux nouveaux messages ;</li>
   <li>la version <b>« - Réponse »</b>, plus courte, pour les réponses et les transferts.</li>
 </ul>
 <p><b>Redémarrez Outlook</b> pour qu'il les prenne en compte.</p>
 
-<h3 id="m365">Synchroniser vers Microsoft 365</h3>
-<p>Outlook sur le web (outlook.office.com), le <b>nouvel Outlook</b> et Outlook sur téléphone n'utilisent pas les signatures du poste. Pour eux, cliquez sur <span class="btn navy">Synchroniser vers Microsoft 365</span> :</p>
+<h3 id="m365">Envoyer vers le nouvel Outlook</h3>
+<p>Outlook sur le web (outlook.office.com), le <b>nouvel Outlook</b> et Outlook sur téléphone n'utilisent pas les signatures du poste. Pour eux, cliquez sur <span class="btn navy">Envoyer vers le nouvel Outlook</span> :</p>
 <ol class="steps">
   <li>Confirmez : la signature va remplacer celle de votre boîte Microsoft 365.</li>
   <li>Une fenêtre bleue PowerShell s'ouvre. La toute première fois, elle installe un module Microsoft. Comptez quelques minutes et ne la fermez pas.</li>
@@ -143,7 +143,7 @@
 <p>Cet onglet liste toutes les signatures d'Outlook sur le poste. Cliquez sur une ligne pour la voir à droite. Les signatures en gras sont celles utilisées par défaut.</p>
 <table>
   <tr><th>Bouton</th><th>Effet</th></tr>
-  <tr><td><span class="btn">Modifier</span> ou double-clic</td><td>Rouvre la signature dans « Ma signature ». Une signature créée ailleurs (ancien outil, à la main) ne peut pas être reprise champ par champ : l'appli propose de la remplacer, sous le même nom, par une signature à la charte. Rien ne change avant « Installer dans Outlook ».</td></tr>
+  <tr><td><span class="btn">Modifier</span> ou double-clic</td><td>Rouvre la signature dans « Ma signature ». Une signature créée ailleurs (ancien outil, à la main) ne peut pas être reprise champ par champ : l'appli propose de la remplacer, sous le même nom, par une signature à la charte. Rien ne change avant « Installer dans Outlook classique ».</td></tr>
   <tr><td><span class="btn plain">Défaut : nouveaux messages</span><br><span class="btn plain">Défaut : réponses</span></td><td>Choisit la signature ajoutée automatiquement. Redémarrez Outlook ensuite.</td></tr>
   <tr><td><span class="btn plain">Supprimer</span></td><td>Après confirmation, envoie la signature dans la Corbeille. On peut la restaurer depuis la Corbeille.</td></tr>
 </table>
@@ -162,7 +162,7 @@
   <dt>La signature n'apparaît pas dans mes nouveaux messages.</dt>
   <dd>Fermez complètement Outlook puis rouvrez-le. Vérifiez ensuite dans l'onglet « Signatures installées » qu'elle est en gras, c'est-à-dire par défaut.</dd>
   <dt>J'utilise le nouvel Outlook ou Outlook sur le web.</dt>
-  <dd>Utilisez <span class="btn navy">Synchroniser vers Microsoft 365</span>.</dd>
+  <dd>Utilisez <span class="btn navy">Envoyer vers le nouvel Outlook</span>.</dd>
   <dt>Ma fonction ou mon numéro sont faux.</dt>
   <dd>Corrigez-les dans le formulaire, puis réinstallez. Pour corriger l'annuaire lui-même, contactez la DSI.</dd>
   <dt>Je ne peux pas changer le logo, l'adresse ou les couleurs.</dt>

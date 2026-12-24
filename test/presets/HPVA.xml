@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- HPVA HOTELS — logo officiel : hpvahotels.com/assets/brand/logo-hpva-navy.png ; LinkedIn : company/hpva-hotels
+     Charte verrouillée (Locked) : logo, couleurs, modèle et coordonnées ne sont pas modifiables par l'utilisateur.
+     Seuls ses champs personnels, la décoration de saison et la mention légale le sont. -->
+<SignatureOutlook>
+  <SignatureName>HPVA ({{Email}})</SignatureName>
+  <TemplateId>hpva</TemplateId>
+  <SetDefaultNew>true</SetDefaultNew>
+  <SetDefaultReply>true</SetDefaultReply>
+  <DisableRoaming>true</DisableRoaming>
+  <AutoRefresh>true</AutoRefresh>
+  <Preset>HPVA</Preset>
+  <Locked>true</Locked>
+  <Champs>
+    <Champ Key="Societe">HPVA HOTELS</Champ>
+    <Champ Key="Adresse">37 rue des Mathurins • 75 008 Paris</Champ>
+    <Champ Key="SiteWeb">www.hpvahotels.com</Champ>
+    <Champ Key="SiteWebLien">https://www.hpvahotels.com/fr/</Champ>
+    <Champ Key="Logo">hpva/logo-hpva.png</Champ>
+    <Champ Key="LogoLargeur">108</Champ>
+    <Champ Key="Couleur">#003C64</Champ>
+    <Champ Key="Couleur2">#CE9F57</Champ>
+    <Champ Key="Metro">Havre Caumartin</Champ>
+    <Champ Key="MetroIcone">hpva/metro.png</Champ>
+    <Champ Key="LinkedIn">https://www.linkedin.com/company/hpva-hotels</Champ>
+    <Champ Key="LinkedInIcone">hpva/linkedin.png</Champ>
+    <Champ Key="Saison">auto</Champ>
+  </Champs>
+</SignatureOutlook>

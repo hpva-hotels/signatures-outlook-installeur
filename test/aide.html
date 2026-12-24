@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aide — Signatures Outlook</title>
+<style>
+  :root { --navy:#003C64; --gold:#CE9F57; --ink:#1f2933; --muted:#5b6673; --line:#dde3ea; --soft:#f4f6f9; --blue:#1f6fb2; }
+  * { box-sizing:border-box; }
+  html { scroll-behavior:smooth; scroll-padding-top:16px; }
+  body { margin:0; font:16px/1.6 "Segoe UI", system-ui, sans-serif; color:var(--ink); background:#fff; }
+  header { background:var(--navy); color:#fff; padding:28px 40px 24px; }
+  header h1 { margin:0; font:600 28px "Segoe UI Semibold","Segoe UI",sans-serif; }
+  header p { margin:6px 0 0; color:var(--gold); }
+  .wrap { display:flex; max-width:1180px; margin:0 auto; }
+  nav { position:sticky; top:0; align-self:flex-start; width:260px; flex:none; padding:28px 16px 28px 32px; max-height:100vh; overflow:auto; }
+  nav h2 { font-size:13px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:18px 0 6px; }
+  nav h2:first-child { margin-top:0; }
+  nav a { display:block; color:var(--ink); text-decoration:none; padding:3px 0 3px 10px; border-left:2px solid transparent; font-size:15px; }
+  nav a:hover { color:var(--blue); border-left-color:var(--gold); }
+  main { flex:1; min-width:0; padding:28px 40px 80px; max-width:860px; }
+  h2.part { font:600 24px "Segoe UI Semibold","Segoe UI",sans-serif; color:var(--navy); margin:8px 0 4px; padding-top:8px; }
+  .part-intro { color:var(--muted); margin:0 0 8px; }
+  h3 { font:600 19px "Segoe UI Semibold","Segoe UI",sans-serif; color:var(--navy); margin:36px 0 8px; padding-top:4px; border-top:1px solid var(--line); padding-top:24px; }
+  h4 { font-size:16px; margin:20px 0 6px; }
+  p, li { max-width:72ch; }
+  ol, ul { padding-left:22px; }
+  li { margin:4px 0; }
+  code, kbd { font:14px Consolas, "Cascadia Mono", monospace; background:var(--soft); border:1px solid var(--line); border-radius:4px; padding:1px 5px; overflow-wrap:anywhere; }
+  pre { font:14px/1.5 Consolas, "Cascadia Mono", monospace; background:#0f2233; color:#e8eef4; padding:12px 16px; border-radius:6px; overflow:auto; white-space:pre-wrap; word-break:break-all; }
+  .btn { display:inline-block; font-weight:600; font-size:14px; color:#fff; background:var(--blue); border-radius:3px; padding:1px 8px; white-space:nowrap; }
+  .btn.navy { background:var(--navy); }
+  .btn.plain { color:var(--ink); background:#fff; border:1px solid #c8cfd8; font-weight:400; }
+  .note { border-left:4px solid var(--gold); background:#fbf6ee; padding:10px 14px; margin:14px 0; border-radius:0 4px 4px 0; }
+  .warn { border-left:4px solid #c2410c; background:#fff4ed; padding:10px 14px; margin:14px 0; border-radius:0 4px 4px 0; }
+  table { border-collapse:collapse; width:100%; margin:10px 0; font-size:15px; table-layout:auto; }
+  td { overflow-wrap:anywhere; }
+  th, td { text-align:left; vertical-align:top; padding:7px 10px; border-bottom:1px solid var(--line); }
+  th { background:var(--soft); font-weight:600; }
+  /* schéma de déploiement */
+  .flow { display:grid; grid-template-columns:1fr 36px 1fr 36px 1fr; align-items:center; gap:0; margin:18px 0 8px; }
+  .box { border:1px solid var(--line); border-radius:8px; padding:12px 14px; background:#fff; min-height:120px; }
+  .box b { display:block; color:var(--navy); margin-bottom:4px; }
+  .box small { color:var(--muted); display:block; line-height:1.45; }
+  .box.dsi { border-top:4px solid var(--gold); }
+  .box.src { border-top:4px solid var(--navy); }
+  .box.pc { border-top:4px solid var(--blue); }
+  .arrow { text-align:center; color:var(--muted); font-size:22px; }
+  .flow-label { display:grid; grid-template-columns:1fr 36px 1fr 36px 1fr; font-size:13px; color:var(--muted); }
+  .steps { counter-reset:s; list-style:none; padding:0; }
+  .steps > li { counter-increment:s; position:relative; padding-left:40px; margin:12px 0; }
+  .steps > li::before { content:counter(s); position:absolute; left:0; top:1px; width:26px; height:26px; border-radius:50%; background:var(--navy); color:#fff; font-weight:600; font-size:14px; text-align:center; line-height:26px; }
+  .faq dt { font-weight:600; margin-top:14px; }
+  .faq dd { margin:4px 0 0 0; color:var(--ink); }
+  .top { font-size:14px; }
+  @media (max-width: 900px) {
+    .wrap { display:block; } nav { position:static; width:auto; padding:16px 24px 0; max-height:none; }
+    main { padding:16px 24px 60px; }
+    .flow, .flow-label { grid-template-columns:1fr; } .arrow { transform:rotate(90deg); }
+  }
+  @media print { nav { display:none; } header { padding:12px 0; } .wrap { display:block; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>Signatures Outlook — Aide</h1>
+  <p>Créer sa signature à la charte HPVA / HHM, l'installer dans Outlook et la synchroniser vers Microsoft 365.</p>
+</header>
+
+<div class="wrap">
+<nav>
+  <h2>Utilisateurs</h2>
+  <a href="#installer">Installer</a>
+<a href="#demarrer">Démarrer</a>
+  <a href="#remplir">Remplir sa signature</a>
+  <a href="#installer-outlook">Installer dans Outlook</a>
+  <a href="#nouvel-outlook">Nouvel Outlook</a>
+  <a href="#m365">Synchroniser vers Microsoft 365</a>
+  <a href="#installees">Signatures installées</a>
+  <a href="#autres">Autres actions</a>
+  <a href="#faq">Questions fréquentes</a>
+</nav>
+
+<main>
+<!-- ======================================================= UTILISATEURS -->
+<h2 class="part" id="utilisateurs">Pour les utilisateurs</h2>
+<p class="part-intro">Quelques minutes suffisent, une seule fois. Ensuite, la signature se met à jour toute seule.</p>
+
+<h3 id="installer">Installer</h3>
+<p>Ouvrez le lien d'installation reçu de la DSI et cliquez sur <b>Installer</b>. Ouvrez le fichier <b>Installer-SignaturesOutlook.exe</b> depuis la barre de téléchargements, choisissez votre entité (si vous aviez déjà une signature, la vôtre est proposée), puis <b>Installer la signature</b>. Après quelques secondes, « C'est prêt ! » s'affiche : votre signature est dans Outlook. Aucun droit administrateur n'est nécessaire.</p>
+<div class="note">Si Windows affiche « Windows a protégé votre ordinateur », cliquez sur <b>Informations complémentaires</b> puis <b>Exécuter quand même</b>, après avoir vérifié que le fichier s'appelle bien <b>Installer-SignaturesOutlook.exe</b>. En cas de doute, contactez la DSI.</div>
+
+<h3 id="demarrer">Démarrer</h3>
+<p>Ouvrez <b>Signatures Outlook</b> depuis le menu Démarrer ou le raccourci du Bureau. La fenêtre a deux onglets :</p>
+<ul>
+  <li><b>Ma signature</b> : le formulaire à gauche, l'aperçu à droite, les boutons en bas ;</li>
+  <li><b>Signatures installées</b> : les signatures déjà présentes dans Outlook sur ce poste.</li>
+</ul>
+<p>Au clavier : <b>Ctrl+Tab</b> (ou Ctrl+1, Ctrl+2…) passe d'un onglet à l'autre, <b>F1</b> ouvre cette aide. Sur un petit écran, l'aperçu se réduit pour rester entier.</p>
+<p>En haut à droite, choisissez votre <b>Entité</b> : <b>HPVA</b> (HPVA Hotels, Paris) ou <b>HHM</b> (HPVA Hotels Management, Joué-lès-Tours). Le logo, l'adresse, les couleurs et le lien LinkedIn suivent l'entité : ils sont gérés par la DSI et ne se modifient pas ici.</p>
+
+<h3 id="remplir">Remplir sa signature</h3>
+<p>Au premier lancement, vos informations sont lues dans l'annuaire Microsoft 365 : nom, fonction, e-mail, téléphones. Vérifiez-les et complétez au besoin. L'aperçu se met à jour pendant la saisie.</p>
+<table>
+  <tr><th>Rubrique</th><th>Ce qu'on y règle</th></tr>
+  <tr><td><b>Signature</b></td><td>Le nom de la signature dans Outlook. Inutile d'y toucher.</td></tr>
+  <tr><td><b>Identité</b></td><td>Prénom, nom, fonction, service, e-mail, téléphone fixe, mobile. Un champ vide n'apparaît pas dans la signature.</td></tr>
+  <tr><td><b>Décoration de saison</b></td><td>« Automatique » décore la signature aux bonnes dates (Noël, Nouvel an, Pâques, Halloween) : logo de l'entité aux couleurs de la fête et petit message. Le message est facultatif.</td></tr>
+  <tr><td><b>Mentions légales</b></td><td>Cochez les mentions voulues : droit à la déconnexion, fraude au RIB, RGPD, environnement. « Autre mention » accepte un texte libre. Survolez une case pour lire le texte complet.</td></tr>
+  <tr><td><b>Options Outlook</b></td><td>Signature par défaut des nouveaux messages, version courte pour les réponses, mise à jour automatique à l'ouverture de session. Laissez les réglages proposés.</td></tr>
+</table>
+<p>À droite, les deux onglets d'aperçu montrent la signature d'un <b>nouveau message</b> (complète) et d'une <b>réponse</b> (version courte).</p>
+
+<h3 id="nouvel-outlook">Vous utilisez le nouvel Outlook</h3>
+<p>L'appli reconnaît l'Outlook utilisé sur le poste et l'indique : sur la page d'installation (« Outlook détecté sur ce poste ») et dans la barre du bas de l'appli.</p>
+<ul>
+  <li><b>Outlook classique</b> : « Installer dans Outlook » suffit.</li>
+  <li><b>Nouvel Outlook</b> : il ne lit pas les signatures enregistrées sur le poste, seulement celle de votre boîte Microsoft 365. Le bouton principal devient <b>« Envoyer vers le nouvel Outlook »</b>. Une fenêtre PowerShell s'ouvre, Microsoft peut demander votre connexion, et la première fois un composant Microsoft s'installe (2 à 5 minutes). La signature vaut aussi pour Outlook sur le web.</li>
+  <li><b>Les deux</b> : les deux boutons sont affichés ; après « Installer dans Outlook classique », l'appli propose l'envoi vers le nouvel Outlook.</li>
+</ul>
+<p><b>Si l'envoi échoue</b>, l'appli propose une autre méthode sans rien installer : « Autres actions » &gt; « Coller dans le nouvel Outlook ». La signature est copiée, la page des signatures d'Outlook s'ouvre, il reste à faire Ctrl+V puis Enregistrer.</p>
+<p><b>Coordonnées</b> : sans Outlook classique, l'annuaire ne peut pas être lu en entier. L'appli reprend au mieux votre nom et votre adresse ; la fonction et les téléphones sont à saisir, et l'appli dit pourquoi.</p>
+
+<h3 id="installer-outlook">Installer dans Outlook</h3>
+<p>Cliquez sur <span class="btn">Installer dans Outlook</span>. Deux signatures sont créées dans Outlook (version classique) :</p>
+<ul>
+  <li>la signature <b>complète</b>, ajoutée automatiquement aux nouveaux messages ;</li>
+  <li>la version <b>« - Réponse »</b>, plus courte, pour les réponses et les transferts.</li>
+</ul>
+<p><b>Redémarrez Outlook</b> pour qu'il les prenne en compte.</p>
+
+<h3 id="m365">Synchroniser vers Microsoft 365</h3>
+<p>Outlook sur le web (outlook.office.com), le <b>nouvel Outlook</b> et Outlook sur téléphone n'utilisent pas les signatures du poste. Pour eux, cliquez sur <span class="btn navy">Synchroniser vers Microsoft 365</span> :</p>
+<ol class="steps">
+  <li>Confirmez : la signature va remplacer celle de votre boîte Microsoft 365.</li>
+  <li>Une fenêtre bleue PowerShell s'ouvre. La toute première fois, elle installe un module Microsoft. Comptez quelques minutes et ne la fermez pas.</li>
+  <li>Connectez-vous avec votre compte Microsoft 365 habituel, si la fenêtre de connexion le demande.</li>
+  <li>Un message confirme l'envoi. La signature apparaît dans Outlook sur le web d'ici quelques minutes.</li>
+</ol>
+<div class="note">La DSI peut aussi pousser les signatures de tout le monde dans Microsoft 365. Dans ce cas, ce bouton ne sert qu'après une modification personnelle.</div>
+
+<h3 id="installees">Signatures installées</h3>
+<p>Cet onglet liste toutes les signatures d'Outlook sur le poste. Cliquez sur une ligne pour la voir à droite. Les signatures en gras sont celles utilisées par défaut.</p>
+<table>
+  <tr><th>Bouton</th><th>Effet</th></tr>
+  <tr><td><span class="btn">Modifier</span> ou double-clic</td><td>Rouvre la signature dans « Ma signature ». Une signature créée ailleurs (ancien outil, à la main) ne peut pas être reprise champ par champ : l'appli propose de la remplacer, sous le même nom, par une signature à la charte. Rien ne change avant « Installer dans Outlook ».</td></tr>
+  <tr><td><span class="btn plain">Défaut : nouveaux messages</span><br><span class="btn plain">Défaut : réponses</span></td><td>Choisit la signature ajoutée automatiquement. Redémarrez Outlook ensuite.</td></tr>
+  <tr><td><span class="btn plain">Supprimer</span></td><td>Après confirmation, envoie la signature dans la Corbeille. On peut la restaurer depuis la Corbeille.</td></tr>
+</table>
+
+<h3 id="autres">Autres actions</h3>
+<p>Le bouton <span class="btn plain">Autres actions ▾</span> en bas à droite regroupe :</p>
+<ul>
+  <li><b>Remplir depuis l'annuaire</b> : relit vos informations dans Microsoft 365, par exemple après un changement de fonction ;</li>
+  <li><b>Copier la signature</b> : pour la coller dans une autre messagerie ou sur le téléphone ;</li>
+  <li><b>Exporter pour déploiement</b> : réservé à la DSI ;</li>
+  <li><b>Ouvrir le dossier des signatures</b> : les fichiers lus par Outlook.</li>
+</ul>
+
+<h3 id="faq">Questions fréquentes</h3>
+<dl class="faq">
+  <dt>La signature n'apparaît pas dans mes nouveaux messages.</dt>
+  <dd>Fermez complètement Outlook puis rouvrez-le. Vérifiez ensuite dans l'onglet « Signatures installées » qu'elle est en gras, c'est-à-dire par défaut.</dd>
+  <dt>J'utilise le nouvel Outlook ou Outlook sur le web.</dt>
+  <dd>Utilisez <span class="btn navy">Synchroniser vers Microsoft 365</span>.</dd>
+  <dt>Ma fonction ou mon numéro sont faux.</dt>
+  <dd>Corrigez-les dans le formulaire, puis réinstallez. Pour corriger l'annuaire lui-même, contactez la DSI.</dd>
+  <dt>Je ne peux pas changer le logo, l'adresse ou les couleurs.</dt>
+  <dd>C'est voulu : la charte est gérée par la DSI pour toute l'entité. Quand elle change, votre signature est mise à jour automatiquement à l'ouverture de session.</dd>
+  <dt>Une notification annonce une mise à jour.</dt>
+  <dd>L'appli ou la charte vient d'être mise à jour. Vous n'avez rien à faire. Un clic sur la notification ouvre l'appli.</dd>
+  <dt>Le bandeau du bas indique « Mise à jour non vérifiée ».</dt>
+  <dd>Le poste n'a pas pu lire les mises à jour de la DSI : le plus souvent, pas de connexion. Vous pouvez continuer à travailler : la mise à jour sera faite plus tard.</dd>
+  <dt>La synchronisation Microsoft 365 échoue.</dt>
+  <dd>Notez le message affiché et transmettez-le à la DSI. L'accès peut être fermé pour votre compte.</dd>
+</dl>
+<p class="top"><a href="#utilisateurs">↑ Haut de la partie</a></p>
+
+</main>
+</div>
+</body>
+</html>
